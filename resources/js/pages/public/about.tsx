@@ -23,7 +23,7 @@ export default function About(_props: PageProps) {
         en: {
             storyTitle: 'Why we built this academy',
             storyOne:
-                'Little Muslim Academy began with a simple problem: parents wanted their children to learn Islamic knowledge through beautiful, fully-vocalized Arabic, but the available platforms were noisy, crowded and unsafe.',
+                'Arabic Horizons Academy began with a simple problem: parents wanted their children to learn Arabic through beautiful, fully-vocalized lessons, but the available platforms were noisy, crowded and unsafe.',
             storyTwo:
                 'So we built a quiet place. Every lesson is reviewed for language, meaning and age-appropriateness before publication. Children learn in Arabic; parents keep control from a private dashboard.',
             valuesTitle: 'What we never compromise on',
@@ -34,7 +34,7 @@ export default function About(_props: PageProps) {
         ar: {
             storyTitle: 'لماذا أنشأنا هذه الأكاديمية؟',
             storyOne:
-                'بدأت أكاديمية المسلم الصغير بسؤال بسيط: كيف يتعلم أطفالنا علوم الدين عبر العربية الفصحى المشكولة الجميلة، دون منصات مزدحمة وغير آمنة؟',
+                'بدأت أكاديمية آفاق العربية بسؤال بسيط: كيف يتعلم أطفالنا علوم الدين عبر العربية الفصحى المشكولة الجميلة، دون منصات مزدحمة وغير آمنة؟',
             storyTwo:
                 'فبنينا مكانًا هادئًا. كل درس يُراجَع لغويًا ومعنىً ومناسبًا للعمر قبل نشره. يتعلم الطفل بالعربية، ويبقى القرار بيد الوالدين في لوحة خاصة.',
             valuesTitle: 'ما لا نتنازل عنه أبدًا',
@@ -45,7 +45,7 @@ export default function About(_props: PageProps) {
         fr: {
             storyTitle: 'Pourquoi nous avons créé cette académie',
             storyOne:
-                'Little Muslim Academy est née d’un besoin simple : apprendre l’islam aux enfants à travers un arabe magnifiquement vocalisé, sans plateformes bruyantes ni espaces non sécurisés.',
+                'Arabic Horizons Academy est née d’un besoin simple : apprendre l’arabe aux enfants à travers un arabe magnifiquement vocalisé, sans plateformes bruyantes ni espaces non sécurisés.',
             storyTwo:
                 'Nous avons donc construit un espace calme. Chaque leçon est relue sur le plan linguistique, religieux et pédagogique avant publication. L’enfant apprend en arabe, le parent garde le contrôle.',
             valuesTitle: 'Nos engagements',

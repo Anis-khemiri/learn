@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
             $table->string('reviewable_type');
             $table->unsignedBigInteger('reviewable_id');
-            $table->enum('stage', ['linguistic', 'islamic', 'educational']);
+            $table->enum('stage', ['linguistic', 'educational']);
             $table->enum('decision', ['pending', 'approved', 'changes_requested', 'rejected'])->default('pending');
             $table->foreignId('reviewer_id')->nullable()->constrained('users')->nullOnDelete();
             $table->text('notes')->nullable();

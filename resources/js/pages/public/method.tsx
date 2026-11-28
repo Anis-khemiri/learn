@@ -24,7 +24,7 @@ export default function Method(_props: PageProps) {
     const copies: Record<string, Copy> = {
         en: {
             introduction:
-                'We teach Islamic knowledge the way it has always been taught best: through the Quranic language, with repetition, gentleness and a review process parents can trust.',
+                'We teach Arabic the way it is learned best: through clear native audio, repetition, gentleness and a review process parents can trust.',
             reviewTitle: 'Three reviews before a lesson goes live',
             reviewBody:
                 'A language editor checks the tashkeel, a scholar checks the meaning, and a teacher checks that the pace suits the age group. Nothing reaches a child without all three signatures.',
@@ -50,7 +50,7 @@ export default function Method(_props: PageProps) {
         },
         fr: {
             introduction:
-                'Nous transmettons le savoir islamique comme il se doit : dans la langue du Coran, avec douceur, répétition et une relecture de confiance.',
+                'Nous transmettons la langue arabe comme il se doit : dans la langue arabe, avec douceur, répétition et une relecture de confiance.',
             reviewTitle: 'Trois relectures avant chaque publication',
             reviewBody:
                 'Un correcteur vérifie la vocalisation, un savant vérifie le sens et un enseignant vérifie le rythme adapté à l’âge. Rien n’est publié sans ces trois validations.',
@@ -84,7 +84,7 @@ export default function Method(_props: PageProps) {
 
     const reviews = [
         { Icon: ScrollText, label: locale === 'ar' ? 'مراجعة لغوية' : locale === 'fr' ? 'Relecture linguistique' : 'Linguistic review' },
-        { Icon: BookOpenCheck, label: locale === 'ar' ? 'مراجعة شرعية' : locale === 'fr' ? 'Relecture religieuse' : 'Scholarly review' },
+        { Icon: BookOpenCheck, label: locale === 'ar' ? 'مراجعة شرعية' : locale === 'fr' ? 'Relecture pedagogique' : 'Pedagogical review' },
         { Icon: Sparkles, label: locale === 'ar' ? 'مراجعة تربوية' : locale === 'fr' ? 'Relecture pédagogique' : 'Educational review' },
     ];
 

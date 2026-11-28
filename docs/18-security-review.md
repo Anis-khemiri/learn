@@ -7,7 +7,7 @@
 | Authentication | Fortify, email verification, 2FA, passkeys |
 | Authorization | Spatie roles/permissions + policies + `role:` middleware; server-side only |
 | Child isolation | `child.mode` middleware, session-bound active child, parent ownership policies |
-| Religious content | Three-stage review + `PublishGuard` |
+| Content quality | Two-stage review + `PublishGuard` |
 | Payments | Locked order, amount/currency verification, idempotency, audited admin verification |
 | Rate limiting | `playback`, `quiz-submit`, `contact` limiters |
 | File delivery | Signed subtitle URLs; signed **and authenticated** attachment URLs |

@@ -69,8 +69,8 @@ class MarketingSeeder extends Seeder
                 'sort_order' => 6,
                 'translations' => [
                     'ar' => ['question' => 'كَيْفَ تَتَأَكَّدُونَ مِنْ صِحَّةِ الْمُحْتَوَى؟', 'answer' => 'كُلُّ دَرْسٍ يَمُرُّ بِثَلَاثِ مَرَاحِلِ مُرَاجَعَةٍ: لُغَوِيَّةٍ، وَشَرْعِيَّةٍ، وَتَرْبَوِيَّةٍ. وَلَا يُنْشَرُ أَيُّ دَرْسٍ قَبْلَ اكْتِمَالِهَا.'],
-                    'en' => ['question' => 'How is the religious content checked?', 'answer' => 'Every lesson passes three independent reviews: linguistic, Islamic, and educational. Nothing is published until all three approve it.'],
-                    'fr' => ['question' => 'Comment le contenu religieux est-il vérifié ?', 'answer' => 'Chaque leçon passe trois revues : linguistique, islamique et pédagogique. Rien n’est publié avant les trois approbations.'],
+                    'en' => ['question' => 'How is content quality checked?', 'answer' => 'Every lesson passes two independent reviews: linguistic and educational. Nothing is published until both approve it.'],
+                    'fr' => ['question' => 'Comment la qualite du contenu est-il vérifié ?', 'answer' => 'Chaque leçon passe deux revues : linguistique, pédagogique. Rien n’est publié avant les deux approbations.'],
                 ],
             ],
             [
@@ -128,7 +128,7 @@ class MarketingSeeder extends Seeder
     private function seedPosts(): void
     {
         $post = Post::updateOrCreate(
-            ['slug' => 'welcome-to-little-muslim-academy'],
+            ['slug' => 'welcome-to-arabic-horizons-academy'],
             [
                 'status' => 'draft',
                 'published_at' => null,
@@ -136,21 +136,21 @@ class MarketingSeeder extends Seeder
         );
 
         $post->translations()->updateOrCreate(['locale' => 'en'], [
-            'title' => 'Welcome to Little Muslim Academy',
-            'excerpt' => 'A first look at our Arabic-first approach to Islamic education for children.',
-            'body' => 'We are building a calm, ad-free space where children learn their religion in fully-vocalized Arabic. This post is a draft and will be reviewed before publication.',
+            'title' => 'Welcome to Arabic Horizons Academy',
+            'excerpt' => 'A first look at our Arabic-first approach to language learning for children.',
+            'body' => 'We are building a calm, ad-free space where children learn Arabic in fully-vocalized lessons. This post is a draft and will be reviewed before publication.',
         ]);
 
         $post->translations()->updateOrCreate(['locale' => 'ar'], [
-            'title' => 'أَهْلًا بِكُمْ فِي أَكَادِيمِيَّةِ الْمُسْلِمِ الصَّغِيرِ',
+            'title' => 'أَهْلًا بِكُمْ فِي أَكَادِيمِيَّةِ آفاق الْعَرَبِيَّةِ',
             'excerpt' => 'نَظْرَةٌ أُولَى عَلَى مَنْهَجِنَا الْعَرَبِيِّ فِي تَعْلِيمِ الْأَطْفَالِ.',
-            'body' => 'نَبْنِي مَكَانًا هَادِئًا بِدُونِ إِعْلَانَاتٍ يَتَعَلَّمُ فِيهِ الْأَطْفَالُ دِينَهُمْ بِاللُّغَةِ الْعَرَبِيَّةِ الْمَشْكُولَةِ. هَذِهِ الْمُسَوَّدَةُ سَتُرَاجَعُ قَبْلَ النَّشْرِ.',
+            'body' => 'نَبْنِي مَكَانًا هَادِئًا بِدُونِ إِعْلَانَاتٍ يَتَعَلَّمُ فِيهِ الْأَطْفَالُ الْعَرَبِيَّةَ بِاللُّغَةِ الْمَشْكُولَةِ. هَذِهِ الْمُسَوَّدَةُ سَتُرَاجَعُ قَبْلَ النَّشْرِ.',
         ]);
 
         $post->translations()->updateOrCreate(['locale' => 'fr'], [
-            'title' => 'Bienvenue à la Little Muslim Academy',
-            'excerpt' => 'Un premier aperçu de notre approche arabe de l’éducation islamique pour enfants.',
-            'body' => 'Nous construisons un espace calme, sans publicité, où les enfants apprennent leur religion en arabe entièrement vocalisé. Ce texte est un brouillon.',
+            'title' => 'Bienvenue à la Arabic Horizons Academy',
+            'excerpt' => 'Un premier apercu de notre approche de l\'enseignement de l\'arabe pour enfants.',
+            'body' => 'Nous construisons un espace calme, sans publicité, où les enfants apprennent l\'arabe en lecons entièrement vocalisé. Ce texte est un brouillon.',
         ]);
     }
 }

@@ -9,7 +9,7 @@
 ## New course go-live
 
 1. Instructor fills Arabic content (full tashkeel) and uploads video metadata.
-2. Linguistic, Islamic and educational reviewers record approvals in admin reviews.
+2. Linguistic and educational reviewers record approvals in admin reviews.
 3. Admin opens the course and confirms `PublishGuard` reports **no blockers**.
 4. Publish. Verify the course appears in `/courses` and its lessons in child mode for enrolled children only.
 5. Product must be active and mapped to the course for purchase.

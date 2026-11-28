@@ -1,4 +1,4 @@
-import { Link } from '@inertiajs/react';
+﻿import { Link } from '@inertiajs/react';
 import { usePage } from '@inertiajs/react';
 import { cn } from '@/lib/utils';
 import type { SharedProps } from '@/types/shared';
@@ -39,7 +39,7 @@ export function Logo({
                         {arabic ? brand.name_ar : brand.name}
                     </span>
                     <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
-                        {arabic ? 'Arabic-first learning' : 'أكاديمية المسلم الصغير'}
+                        {arabic ? 'Arabic-first learning' : 'أكاديمية آفاق العربية'}
                     </span>
                 </span>
             )}

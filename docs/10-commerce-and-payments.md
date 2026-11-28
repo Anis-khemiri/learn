@@ -1,4 +1,4 @@
-# 10. Commerce and payments
+﻿# 10. Commerce and payments
 
 ## Products
 
@@ -6,7 +6,7 @@
 
 | Slug | Price | Status |
 |---|---|---|
-| `my-first-islam` | $19 | active |
+| `my-first-arabic` | $19 | active |
 | `three-course-bundle` | $39 | inactive |
 | `six-course-bundle` | $79 | inactive |
 | `family-package` | $99 | inactive |

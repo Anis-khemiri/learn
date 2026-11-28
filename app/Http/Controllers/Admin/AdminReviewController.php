@@ -45,7 +45,6 @@ class AdminReviewController extends Controller
             'stages' => ContentReview::STAGES,
             'can' => [
                 'linguistic' => $request->user()->can('content.review.linguistic'),
-                'islamic' => $request->user()->can('content.review.islamic'),
                 'educational' => $request->user()->can('content.review.educational'),
                 'publish' => $request->user()->can('course.publish'),
             ],

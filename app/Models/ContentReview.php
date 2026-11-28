@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\MorphTo;
 
 class ContentReview extends Model
 {
-    public const STAGES = ['linguistic', 'islamic', 'educational'];
+    public const STAGES = ['linguistic', 'educational'];
 
     protected $fillable = [
         'reviewable_type', 'reviewable_id', 'stage', 'decision',

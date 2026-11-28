@@ -12,7 +12,7 @@ import { useI18n } from '@/lib/i18n';
 
 const LOCALES = ['ar', 'en', 'fr'] as const;
 type Locale = (typeof LOCALES)[number];
-const REVIEW_STAGES = ['linguistic', 'islamic', 'educational'];
+const REVIEW_STAGES = ['linguistic', 'educational'];
 
 type QualityReport = {
     letters: number;

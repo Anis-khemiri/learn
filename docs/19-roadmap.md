@@ -36,7 +36,7 @@ Four shells, i18n/RTL, design tokens, all public/parent/child/commerce/admin pag
 ## Definition of done for MVP
 
 - All tests green and production build succeeds.
-- No published religious content without three approvals.
+- No published content without review approvals.
 - No enrolment without verified payment.
 - No child credentials, public profiles, chat or ads.
 - Four shells responsive, accessible, RTL-correct.

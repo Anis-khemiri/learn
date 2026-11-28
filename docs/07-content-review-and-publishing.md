@@ -3,7 +3,7 @@
 ## Pipeline
 
 ```
-Draft → Linguistic review → Islamic review → Educational review → Approved → Published
+Draft → Linguistic review →  → Educational review → Approved → Published
 ```
 
 Each stage is a `content_reviews` row with `stage`, `decision` (`approved|changes_requested|rejected`) and reviewer notes. `content_revisions` snapshots content at submission time.
@@ -27,7 +27,7 @@ Course visibility (`Course::published()`) requires **both** status and timestamp
 
 ## Seeded content
 
-`CourseSeeder` creates the 30-lesson / 6-section "My First Islam" skeleton but deliberately leaves everything in draft. Nothing religious is publicly visible until the three reviews and video preparation are complete.
+`CourseSeeder` creates the 30-lesson / 6-section "My First Arabic" skeleton but deliberately leaves everything in draft. Nothing is publicly visible until the reviews and video preparation are complete.
 
 ## Re-review policy
 

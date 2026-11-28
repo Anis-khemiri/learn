@@ -1,4 +1,4 @@
-import { Link, router, usePage } from '@inertiajs/react';
+﻿import { Link, router, usePage } from '@inertiajs/react';
 import { Award, BookOpen, Home, LockKeyhole, LogOut, Sparkles } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { ChildAvatar } from '@/components/lma/child-avatar';
@@ -34,7 +34,7 @@ export default function ChildLayout({ children }: { children: ReactNode }) {
                         </span>
                         <span className="hidden flex-col leading-tight sm:flex">
                             <span className="arabic-text text-base font-extrabold text-teal-800 dark:text-teal-200">
-                                أكاديمية المسلم الصغير
+                                أكاديمية آفاق العربية
                             </span>
                             <span className="text-[11px] font-semibold text-muted-foreground">وضع الطفل</span>
                         </span>

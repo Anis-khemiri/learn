@@ -1,4 +1,4 @@
-import { Head, Link, usePage } from '@inertiajs/react';
+﻿import { Head, Link, usePage } from '@inertiajs/react';
 import { FileText, Mail, ShieldCheck } from 'lucide-react';
 import { PageHero } from '@/components/lma/page-hero';
 import { useI18n } from '@/lib/i18n';
@@ -23,9 +23,9 @@ export default function Terms({ content = null, sections = null, updated_at = nu
     const hasProvidedContent = Boolean(content || (sections && sections.length > 0));
 
     const intro: Record<string, string> = {
-        en: 'These terms govern your use of Little Muslim Academy. By creating a parent account or placing an order, you agree to them.',
-        ar: 'تحكم هذه الشروط استخدامك لأكاديمية المسلم الصغير. بإنشاء حساب والد أو تقديم طلب، فإنك توافق عليها.',
-        fr: 'Ces conditions régissent votre utilisation de Little Muslim Academy. En créant un compte parent ou une commande, vous les acceptez.',
+        en: 'These terms govern your use of Arabic Horizons Academy. By creating a parent account or placing an order, you agree to them.',
+        ar: 'تحكم هذه الشروط استخدامك لأكاديمية آفاق العربية. بإنشاء حساب والد أو تقديم طلب، فإنك توافق عليها.',
+        fr: 'Ces conditions régissent votre utilisation de Arabic Horizons Academy. En créant un compte parent ou une commande, vous les acceptez.',
     };
     const fallback: Record<string, Array<{ title: string; body: string }>> = {
         en: [

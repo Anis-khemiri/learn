@@ -17,7 +17,7 @@ Route files are registered in `bootstrap/app.php` and split by shell. Run `php a
 
 ```
 course.create, course.update, course.delete, course.publish,
-content.review.linguistic, content.review.islamic, content.review.educational,
+content.review.linguistic, content.review.educational,
 order.update, order.refund, settings.update, user.manage
 ```
 

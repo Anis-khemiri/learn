@@ -33,7 +33,7 @@ type LessonRow = {
 type PageProps = {
     lessons: Paginated<LessonRow>;
     stages: string[];
-    can: { linguistic: boolean; islamic: boolean; educational: boolean; publish: boolean };
+    can: { linguistic: boolean; educational: boolean; publish: boolean };
 };
 
 const textareaClass =
@@ -145,7 +145,7 @@ export default function AdminReviewsIndex({ lessons, stages, can }: PageProps) {
                 <div>
                     <h1 className="text-2xl font-bold">Content reviews</h1>
                     <p className="text-sm text-muted-foreground">
-                        Lessons awaiting linguistic, Islamic and educational approval.
+                        Lessons awaiting linguistic and educational approval.
                     </p>
                     <p className="mt-1 text-xs text-muted-foreground">
                         {can.publish

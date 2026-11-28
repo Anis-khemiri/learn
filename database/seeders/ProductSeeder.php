@@ -10,11 +10,11 @@ class ProductSeeder extends Seeder
 {
     public function run(): void
     {
-        $course = Course::where('slug', 'my-first-islam')->first();
+        $course = Course::where('slug', 'my-first-arabic')->first();
 
         $products = [
             [
-                'slug' => 'my-first-islam-single',
+                'slug' => 'my-first-arabic-single',
                 'type' => 'course',
                 'course_id' => $course?->id,
                 'price' => 19,
@@ -23,8 +23,8 @@ class ProductSeeder extends Seeder
                 'sort_order' => 1,
                 'names' => [
                     'ar' => ['name' => 'كُورْسُ الْإِسْلَامِ الْأَوَّلِ', 'description' => 'وُصُولٌ كَامِلٌ لِكُورْسِ «الْإِسْلَامُ الْأَوَّلُ» لِطِفْلٍ وَاحِدٍ.', 'features' => ['ثَلَاثُونَ دَرْسًا مَشْكُولَةً', 'اِخْتِبَارَاتٌ تَفَاعُلِيَّةٌ', 'شَهَادَةُ إِتْمَامٍ', 'وُصُولٌ لِمُدَّةِ سَنَةٍ']],
-                    'en' => ['name' => 'My First Islam — Single Course', 'description' => 'Full access to “My First Islam” for one child.', 'features' => ['30 fully-vocalized lessons', 'Interactive quizzes', 'Completion certificate', '12 months of access']],
-                    'fr' => ['name' => 'Mon premier Islam — Cours unique', 'description' => 'Accès complet à « Mon premier Islam » pour un enfant.', 'features' => ['30 leçons vocalisées', 'Quiz interactifs', 'Certificat de réussite', '12 mois d’accès']],
+                    'en' => ['name' => 'My First Arabic — Single Course', 'description' => 'Full access to “My First Arabic” for one child.', 'features' => ['30 fully-vocalized lessons', 'Interactive quizzes', 'Completion certificate', '12 months of access']],
+                    'fr' => ['name' => 'Mon premier arabe — Cours unique', 'description' => 'Accès complet à « Mon premier arabe » pour un enfant.', 'features' => ['30 leçons vocalisées', 'Quiz interactifs', 'Certificat de réussite', '12 mois d’accès']],
                 ],
             ],
             [

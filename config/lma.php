@@ -2,9 +2,9 @@
 
 return [
     'brand' => [
-        'name' => 'Little Muslim Academy',
-        'name_ar' => 'أَكَادِيمِيَّةُ الْمُسْلِمِ الصَّغِيرِ',
-        'support_email' => env('LMA_SUPPORT_EMAIL', 'support@littlemuslimacademy.test'),
+        'name' => 'Arabic Horizons Academy',
+        'name_ar' => 'أَكَادِيمِيَّةُ آفاق الْعَرَبِيَّةِ',
+        'support_email' => env('LMA_SUPPORT_EMAIL', 'support@arabichorizons.test'),
     ],
 
     'locales' => ['en', 'ar', 'fr'],
@@ -15,7 +15,7 @@ return [
     'supported_currencies' => ['USD', 'EUR', 'GBP', 'CAD', 'AUD'],
 
     /*
-     | Publication gate. Religious content must pass linguistic, Islamic and
+     | Publication gate. Content must pass linguistic and
      | educational review before a lesson can go live.
      */
     'require_content_reviews' => (bool) env('LMA_REQUIRE_CONTENT_REVIEWS', true),
@@ -32,7 +32,7 @@ return [
         'gateway' => env('LMA_PAYMENT_GATEWAY', 'manual'),
         'manual' => [
             'bank_name' => env('LMA_BANK_NAME', 'Bank details are configured in Settings'),
-            'account_name' => env('LMA_BANK_ACCOUNT_NAME', 'Little Muslim Academy'),
+            'account_name' => env('LMA_BANK_ACCOUNT_NAME', 'Arabic Horizons Academy'),
             'iban' => env('LMA_BANK_IBAN', '—'),
             'swift' => env('LMA_BANK_SWIFT', '—'),
         ],

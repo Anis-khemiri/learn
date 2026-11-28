@@ -1,6 +1,6 @@
-# Little Muslim Academy — أكاديمية المسلم الصغير
+# Arabic Horizons Academy — أكاديمية آفاق العربية
 
-An Arabic-first, fully-vocalized Islamic video course platform for children, built with Laravel 13, Inertia 3, React 19, TypeScript, Tailwind 4 and MySQL.
+An Arabic-first, fully-vocalized Arabic language learning platform for children, built with Laravel 13, Inertia 3, React 19, TypeScript, Tailwind 4 and MySQL.
 
 ## Quick start (development)
 
@@ -18,12 +18,12 @@ php artisan serve           # plus your Vite dev server, or use Herd/Laragon
 
 | Role | Email | Password |
 |---|---|---|
-| Super admin | `admin@littlemuslimacademy.test` | `ChangeMe!2026` |
+| Super admin | `admin@arabichorizons.test` | `ChangeMe!2026` |
 | Parent | `parent@example.com` | `password` |
 
 Children have no email or password — select a child profile from the parent dashboard to enter kid mode.
 
-> All seeded courses are unpublished drafts. Nothing religious goes live without linguistic, Islamic and educational approval.
+> All seeded courses are unpublished drafts. Nothing goes live without linguistic and educational approval.
 
 ## Tests and build
 

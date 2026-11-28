@@ -11,7 +11,7 @@ class RolesAndPermissionsSeeder extends Seeder
 {
     /**
      * Permissions are deliberately granular so that the review workflow can be
-     * split between linguistic, Islamic and educational specialists.
+     * split between linguistic and educational specialists.
      */
     public const PERMISSIONS = [
         'course.create',
@@ -19,7 +19,6 @@ class RolesAndPermissionsSeeder extends Seeder
         'course.delete',
         'course.publish',
         'content.review.linguistic',
-        'content.review.islamic',
         'content.review.educational',
         'order.update',
         'order.refund',
@@ -44,7 +43,7 @@ class RolesAndPermissionsSeeder extends Seeder
 
         $admin->syncPermissions([
             'course.create', 'course.update', 'course.delete', 'course.publish',
-            'content.review.linguistic', 'content.review.islamic', 'content.review.educational',
+            'content.review.linguistic', 'content.review.educational',
             'order.update', 'order.refund', 'settings.update', 'user.manage',
         ]);
 

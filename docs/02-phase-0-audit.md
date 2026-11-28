@@ -17,7 +17,7 @@ The full pre-build audit covered 20 areas: product goals, audience, languages, r
 
 ## Principal risks found
 
-- **Religious content risk:** a WordPress-style "publish" button would allow unreviewed material. Mitigated by `PublishGuard` (see `07-content-review-and-publishing.md`).
+- **Content quality risk:** a WordPress-style "publish" button would allow unreviewed material. Mitigated by `PublishGuard` (see `07-content-review-and-publishing.md`).
 - **Video protection risk:** unlisted YouTube is *not* access control. Authorisation is enforced server-side before a playback URL is issued, but the URL itself is shareable. Documented to operators and parents in the UI; migrate to a signed/DRM provider for production (see `09-video-delivery.md`).
 - **Payment fraud risk:** client-side "success" callbacks are meaningless. Mitigated by order locking, amount/currency checks, idempotency, and admin verification.
 - **Child privacy risk:** public profiles, emails and chat are structurally absent — not merely hidden in CSS.

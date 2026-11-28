@@ -11,7 +11,7 @@ The project uses the official Laravel React starter kit: Fortify handles registr
 
 ## Staff accounts
 
-- Seeded super admin: `admin@littlemuslimacademy.test` / `ChangeMe!2026` (change immediately in production).
+- Seeded super admin: `admin@arabichorizons.test` / `ChangeMe!2026` (change immediately in production).
 - Roles: `super_admin`, `admin`, `instructor`, `parent`.
 - Staff log in through the same Fortify form and are redirected by `DashboardRedirectController` to `/admin`.
 
@@ -31,7 +31,7 @@ The project uses the official Laravel React starter kit: Fortify handles registr
 | Assign purchases to children | yes | no | support only | no |
 | Create/update courses | no | yes | yes | no |
 | Publish course | no | no | yes | no |
-| Review linguistic/islamic | no | no | yes | no |
+| Review linguistic | no | no | yes | no |
 | Review educational | no | yes | yes | no |
 | Verify payments / refund | no | no | yes | no |
 | Change platform settings | no | no | yes | no |

@@ -4,7 +4,7 @@
 
 - `ar` is the canonical educational locale. `en`/`fr` translations are interface aids and optional subtitles.
 - Narration scripts are Arabic only. English/French text must never replace the Arabic lesson script or voiceover.
-- Full tashkeel is mandatory in lesson scripts and Islamic formulas (duas, adhkar, Qur'anic quotes).
+- Full tashkeel is mandatory in lesson scripts and all Arabic text.
 
 ## Implementation
 
@@ -21,7 +21,7 @@ The seeded sample script currently measures ~75.8% tashkeel coverage. The platfo
 
 - [ ] Arabic title present (`title_ar`) for every lesson and section.
 - [ ] Script written in Classical Arabic with full tashkeel; no romanisation.
-- [ ] Qur'anic verses and hadiths referenced with source where used.
+- [ ] Cultural references verified for accuracy and inclusivity.
 - [ ] Age-appropriate vocabulary and length for the assigned age group.
 - [ ] Subtitles (if any) are supplementary `subtitle_tracks`, not replacements.
 - [ ] Three review approvals recorded before publish attempt.

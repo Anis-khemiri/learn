@@ -254,7 +254,7 @@ export default function AdminSettings({ settings, videoProviders, gateway, local
                                 />
                             </Field>
                             <div className="space-y-1.5">
-                                <p className="text-sm font-semibold">Require scholarly reviews</p>
+                                <p className="text-sm font-semibold">Require content reviews</p>
                                 <label
                                     htmlFor="content-require-reviews"
                                     className="flex items-center gap-3 rounded-lg border p-3 text-sm"

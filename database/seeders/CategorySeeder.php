@@ -10,56 +10,17 @@ class CategorySeeder extends Seeder
     public function run(): void
     {
         $categories = [
-            [
-                'slug' => 'aqeedah',
-                'icon' => 'star',
-                'sort_order' => 1,
-                'names' => [
-                    'ar' => 'الْعَقِيدَة',
-                    'en' => 'Aqeedah (Belief)',
-                    'fr' => 'Croyance',
-                ],
-            ],
-            [
-                'slug' => 'worship',
-                'icon' => 'mosque',
-                'sort_order' => 2,
-                'names' => [
-                    'ar' => 'الْعِبَادَات',
-                    'en' => 'Worship',
-                    'fr' => 'Adoration',
-                ],
-            ],
-            [
-                'slug' => 'quran',
-                'icon' => 'book',
-                'sort_order' => 3,
-                'names' => [
-                    'ar' => 'الْقُرْآنُ الْكَرِيم',
-                    'en' => 'The Noble Quran',
-                    'fr' => 'Le Saint Coran',
-                ],
-            ],
-            [
-                'slug' => 'manners',
-                'icon' => 'heart',
-                'sort_order' => 4,
-                'names' => [
-                    'ar' => 'الْأَخْلَاقُ الْإِسْلَامِيَّة',
-                    'en' => 'Islamic Manners',
-                    'fr' => 'Bonnes manières islamiques',
-                ],
-            ],
-            [
-                'slug' => 'prophets',
-                'icon' => 'moon',
-                'sort_order' => 5,
-                'names' => [
-                    'ar' => 'قِصَصُ الْأَنْبِيَاء',
-                    'en' => 'Stories of the Prophets',
-                    'fr' => 'Histoires des Prophètes',
-                ],
-            ],
+            ['slug' => 'msa', 'icon' => 'book-open', 'sort_order' => 1, 'names' => ['ar' => 'الْفُصْحَى (الْعَرَبِيَّةُ الْمُعَاصِرَةُ)', 'en' => 'Modern Standard Arabic', 'fr' => 'Arabe standard moderne']],
+            ['slug' => 'conversation', 'icon' => 'message-circle', 'sort_order' => 2, 'names' => ['ar' => 'الْمُحَادَثَةُ', 'en' => 'Conversation', 'fr' => 'Conversation']],
+            ['slug' => 'grammar', 'icon' => 'layers', 'sort_order' => 3, 'names' => ['ar' => 'النَّحْوُ وَالصَّرْفُ', 'en' => 'Grammar', 'fr' => 'Grammaire']],
+            ['slug' => 'vocabulary', 'icon' => 'list', 'sort_order' => 4, 'names' => ['ar' => 'الْمُفْرَدَاتُ', 'en' => 'Vocabulary', 'fr' => 'Vocabulaire']],
+            ['slug' => 'pronunciation', 'icon' => 'mic', 'sort_order' => 5, 'names' => ['ar' => 'النُّطْقُ', 'en' => 'Pronunciation', 'fr' => 'Prononciation']],
+            ['slug' => 'listening', 'icon' => 'headphones', 'sort_order' => 6, 'names' => ['ar' => 'الِاسْتِمَاعُ', 'en' => 'Listening', 'fr' => 'Compréhension orale']],
+            ['slug' => 'reading', 'icon' => 'book', 'sort_order' => 7, 'names' => ['ar' => 'الْقِرَاءَةُ', 'en' => 'Reading', 'fr' => 'Lecture']],
+            ['slug' => 'writing', 'icon' => 'pen-tool', 'sort_order' => 8, 'names' => ['ar' => 'الْكِتَابَةُ', 'en' => 'Writing', 'fr' => 'Écriture']],
+            ['slug' => 'travel', 'icon' => 'plane', 'sort_order' => 9, 'names' => ['ar' => 'الْعَرَبِيَّةُ لِلْمُسَافِرِينَ', 'en' => 'Arabic for Travelers', 'fr' => 'Arabe pour voyageurs']],
+            ['slug' => 'business', 'icon' => 'briefcase', 'sort_order' => 10, 'names' => ['ar' => 'الْعَرَبِيَّةُ لِلْأَعْمَالِ', 'en' => 'Arabic for Business', 'fr' => 'Arabe des affaires']],
+            ['slug' => 'culture', 'icon' => 'globe', 'sort_order' => 11, 'names' => ['ar' => 'الثَّقَافَةُ وَالتَّوَاصُلُ', 'en' => 'Culture & Communication', 'fr' => 'Culture et communication']],
         ];
 
         foreach ($categories as $row) {

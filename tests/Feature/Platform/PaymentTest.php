@@ -37,7 +37,7 @@ class PaymentTest extends TestCase
         OrderItem::create([
             'order_id' => $order->id,
             'course_id' => $course->id,
-            'name' => 'My First Islam',
+            'name' => 'My First Arabic',
             'unit_price' => $total,
             'quantity' => 1,
             'discount_total' => 0,

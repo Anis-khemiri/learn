@@ -56,7 +56,7 @@
     <div class="frame">
         <div class="inner">
             <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
-            <div class="brand">أَكَادِيمِيَّةُ الْمُسْلِمِ الصَّغِيرِ</div>
+            <div class="brand">أَكَادِيمِيَّةُ آفاق الْعَرَبِيَّةِ</div>
 
             <div class="title">شَهَادَةُ إِتْمَامٍ</div>
             <div class="subtitle">Certificate of Completion</div>

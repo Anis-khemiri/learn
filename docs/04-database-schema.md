@@ -20,7 +20,7 @@ Migrations are grouped in `database/migrations` and use `utf8mb4`. Translation t
 
 ### Review workflow
 - `content_revisions` — snapshots of submitted content.
-- `content_reviews` — stage (`linguistic|islamic|educational`), decision, reviewer, notes.
+- `content_reviews` — stage (`linguistic|educational`), decision, reviewer, notes.
 
 ### Learning
 - `enrollments` — child/course/source/granted_at/revoked_at.
