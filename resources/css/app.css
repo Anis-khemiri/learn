@@ -1,0 +1,200 @@
+@import 'tailwindcss';
+
+@import 'tw-animate-css';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --font-sans:
+        'Tajawal', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+    --font-arabic:
+        'Noto Naskh Arabic', 'Tajawal', 'Amiri', serif;
+    --font-display:
+        'Tajawal', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-gold-50: #fdf8ec;
+    --color-gold-100: #f9edcd;
+    --color-gold-200: #f2d99a;
+    --color-gold-300: #e9c063;
+    --color-gold-400: #d4a72c;
+    --color-gold-500: #bd8f1f;
+    --color-gold-600: #9a6f18;
+    --color-gold-700: #7a5516;
+    --color-gold-800: #5f4215;
+    --color-gold-900: #4d3613;
+
+    --color-teal-50: #effcf9;
+    --color-teal-100: #c9f7ee;
+    --color-teal-200: #96eee0;
+    --color-teal-300: #5bddcc;
+    --color-teal-400: #2cc4b4;
+    --color-teal-500: #14a89b;
+    --color-teal-600: #0f766e;
+    --color-teal-700: #0d625c;
+    --color-teal-800: #0e4f4b;
+    --color-teal-900: #0f423f;
+
+    --radius-lg: var(--radius);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-sm: calc(var(--radius) - 4px);
+
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+
+    --color-sidebar: var(--sidebar);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+    --background: oklch(0.995 0.006 95);
+    --foreground: oklch(0.27 0.02 250);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.27 0.02 250);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.27 0.02 250);
+    --primary: oklch(0.48 0.08 185);
+    --primary-foreground: oklch(0.99 0.005 95);
+    --secondary: oklch(0.96 0.015 90);
+    --secondary-foreground: oklch(0.35 0.04 250);
+    --muted: oklch(0.96 0.01 95);
+    --muted-foreground: oklch(0.52 0.02 250);
+    --accent: oklch(0.95 0.04 90);
+    --accent-foreground: oklch(0.35 0.06 70);
+    --destructive: oklch(0.577 0.245 27.325);
+    --destructive-foreground: oklch(0.985 0 0);
+    --border: oklch(0.9 0.012 95);
+    --input: oklch(0.9 0.012 95);
+    --ring: oklch(0.48 0.08 185);
+    --chart-1: oklch(0.55 0.11 185);
+    --chart-2: oklch(0.72 0.13 85);
+    --chart-3: oklch(0.6 0.12 240);
+    --chart-4: oklch(0.68 0.14 40);
+    --chart-5: oklch(0.62 0.15 320);
+    --radius: 0.75rem;
+    --sidebar: oklch(0.99 0.008 95);
+    --sidebar-foreground: oklch(0.3 0.02 250);
+    --sidebar-primary: oklch(0.48 0.08 185);
+    --sidebar-primary-foreground: oklch(0.99 0.005 95);
+    --sidebar-accent: oklch(0.95 0.02 90);
+    --sidebar-accent-foreground: oklch(0.35 0.04 250);
+    --sidebar-border: oklch(0.9 0.012 95);
+    --sidebar-ring: oklch(0.48 0.08 185);
+}
+
+.dark {
+    --background: oklch(0.19 0.015 240);
+    --foreground: oklch(0.96 0.008 95);
+    --card: oklch(0.23 0.018 240);
+    --card-foreground: oklch(0.96 0.008 95);
+    --popover: oklch(0.23 0.018 240);
+    --popover-foreground: oklch(0.96 0.008 95);
+    --primary: oklch(0.7 0.1 180);
+    --primary-foreground: oklch(0.19 0.02 240);
+    --secondary: oklch(0.28 0.02 240);
+    --secondary-foreground: oklch(0.96 0.008 95);
+    --muted: oklch(0.28 0.02 240);
+    --muted-foreground: oklch(0.72 0.015 95);
+    --accent: oklch(0.32 0.03 200);
+    --accent-foreground: oklch(0.96 0.008 95);
+    --destructive: oklch(0.5 0.18 25);
+    --destructive-foreground: oklch(0.98 0 0);
+    --border: oklch(0.32 0.02 240);
+    --input: oklch(0.32 0.02 240);
+    --ring: oklch(0.7 0.1 180);
+    --chart-1: oklch(0.7 0.12 185);
+    --chart-2: oklch(0.78 0.14 85);
+    --chart-3: oklch(0.7 0.12 240);
+    --chart-4: oklch(0.75 0.14 40);
+    --chart-5: oklch(0.72 0.15 320);
+    --sidebar: oklch(0.22 0.018 240);
+    --sidebar-foreground: oklch(0.96 0.008 95);
+    --sidebar-primary: oklch(0.7 0.1 180);
+    --sidebar-primary-foreground: oklch(0.19 0.02 240);
+    --sidebar-accent: oklch(0.3 0.025 240);
+    --sidebar-accent-foreground: oklch(0.96 0.008 95);
+    --sidebar-border: oklch(0.32 0.02 240);
+    --sidebar-ring: oklch(0.7 0.1 180);
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+
+    [dir='rtl'] .rtl-flip {
+        transform: scaleX(-1);
+    }
+}
+
+@layer components {
+    .lma-container {
+        @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .arabic-text {
+        font-family: var(--font-arabic);
+        line-height: 2.1;
+        letter-spacing: 0;
+    }
+
+    .pattern-dots {
+        background-image: radial-gradient(currentColor 1px, transparent 1px);
+        background-size: 18px 18px;
+    }
+
+    .child-card {
+        @apply rounded-3xl border-2 bg-card shadow-[0_10px_0_0_rgba(15,118,110,0.08)];
+    }
+}
+
+/* Keep long Arabic paragraphs readable and avoid clipped diacritics. */
+.arabic-text,
+[lang='ar'] {
+    text-rendering: optimizeLegibility;
+}
