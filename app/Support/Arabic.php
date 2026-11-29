@@ -13,7 +13,7 @@ namespace App\Support;
  */
 final class Arabic
 {
-    /** Harakat + Quranic annotation marks + tatweel. */
+    /** Harakat + Arabic annotation marks + tatweel. */
     private const DIACRITICS = '/[\x{0610}-\x{061A}\x{064B}-\x{065F}\x{0670}\x{06D6}-\x{06ED}\x{0640}]/u';
 
     public static function stripTashkeel(string $text): string

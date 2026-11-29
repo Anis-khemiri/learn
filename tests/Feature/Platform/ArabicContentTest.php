@@ -52,7 +52,7 @@ class ArabicContentTest extends TestCase
     {
         $this->assertTrue(Arabic::hasArabic('اللَّهُ'));
         $this->assertFalse(Arabic::hasLatin('اللَّهُ'));
-        $this->assertTrue(Arabic::hasLatin('Allah'));
+        $this->assertTrue(Arabic::hasLatin('Arabic'));
     }
 
     public function test_normalisation_folds_hamza_and_taa_marbuta(): void
